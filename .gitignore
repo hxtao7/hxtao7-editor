@@ -8,3 +8,4 @@
 *.task
 # Binaries supplied by the local dependency install
 /04-开发/public/vendor/portrait-retouch/wasm/
+!/docs/media/demo.mp4
