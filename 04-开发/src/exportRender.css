@@ -1,0 +1,40 @@
+html,
+body,
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.export-render-root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  display: flex;
+}
+
+.export-render-root .preview {
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  flex: none;
+}
+
+.export-render-root .stage {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background: #000;
+}
+
+.export-render-root .controls {
+  display: none !important;
+}
+

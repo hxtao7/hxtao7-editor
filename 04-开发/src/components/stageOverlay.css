@@ -1,0 +1,3 @@
+.stage-overlay, .stage-overlay-content { position: absolute; inset: 0; pointer-events: none; }
+.stage-overlay-hit { position: absolute; pointer-events: auto; cursor: move; touch-action: none; z-index: 1; }
+.stage-overlay-hit.is-selected { outline: 1px solid #84d7ff; box-shadow: 0 0 0 1px #18334696; }

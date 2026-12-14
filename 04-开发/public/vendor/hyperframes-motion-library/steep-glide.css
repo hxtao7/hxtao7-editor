@@ -1,0 +1,37 @@
+/* Fixed camera and page dimensions adapted from video-shotcraft (Apache-2.0). */
+.glide-root { position:absolute; inset:0; overflow:hidden; background:#060409; pointer-events:none; }
+.glide-root[hidden] {display:none}
+.glide-design {position:absolute;left:50%;top:50%;width:1920px;height:1080px;overflow:hidden;background:#060409; font: 600 64px/1.18 "Segoe UI","Microsoft YaHei",sans-serif;color:#27262d;}
+.glide-layer,.glide-camera,.glide-glow,.glide-haze,.glide-shade,.glide-edge {position:absolute;inset:0}
+.glide-glow {background:radial-gradient(ellipse 40% 50% at 20% 66%,color-mix(in srgb, var(--glide-accent) 19%, transparent),transparent 70%)}
+.glide-haze {background:linear-gradient(100deg,rgba(6,4,10,.62),rgba(6,4,10,.28) 18%,transparent 40%),radial-gradient(ellipse 105% 95% at 55% 42%,transparent 60%,rgba(3,2,8,.25) 85%,rgba(2,1,6,.5));}
+.glide-camera {perspective:1100px;perspective-origin:30% 58%}
+.glide-wall {position:absolute;left:40%;top:15%;transform-origin:0 0;transform:rotateY(-60deg) rotateZ(-2deg)}
+.glide-sheet {position:relative;width:6200px;height:2400px;transform-origin:0 0;overflow:hidden;border-radius:64px;background:#f4f4f6;box-shadow:0 0 220px #dcd2ff59}
+.glide-image {width:100%;height:100%;display:block;object-fit:cover;object-position:left top}
+.glide-header {width:100%;height:230px;border-bottom:4px solid #dcdce2}
+.glide-brand,.glide-small-tab,.glide-space-name,.glide-menu,.glide-tab,.glide-title,.glide-tabs,.glide-mark {white-space:nowrap}
+.glide-small-tab {font-size:66px}
+.glide-brand {font-size:150px;font-weight:740;letter-spacing:-.036em}
+.glide-space-name {font-size:92px;font-weight:760}
+.glide-icon-tile {width:620px;height:350px;border-radius:56px;background:#ececf0;color:#24202d;display:grid;place-content:center;font-size:120px}
+.glide-home {width:2900px;height:168px;border-radius:34px;border:3.5px solid #8e86cc;background:#8073ee19;color:#5953a7;padding:34px 56px;font-size:70px}
+.glide-menu {font-size:68px;font-weight:520}
+.glide-mark {font:700 430px/1 "Segoe UI",sans-serif;letter-spacing:-.04em}
+.glide-arrow {font-size:165px}
+.glide-float-shadow {position:absolute !important;inset:0;pointer-events:none}
+.glide-widget {width:640px;height:380px;padding:52px 60px;border-radius:56px;background:linear-gradient(#fff,#f9f9fb);border:3px solid #2420300f;box-shadow:0 8px 24px #9696af29,0 40px 90px -30px #78789652;overflow:hidden}
+.glide-widget-label,.glide-widget-value {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.glide-widget-label {font-size:46px}
+.glide-widget-label:before {content:"";display:inline-block;width:22px;height:22px;margin-right:20px;border-radius:7px;background:var(--glide-accent)}
+.glide-widget-value {margin-top:28px;font:740 110px/1.05 "Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:-.04em}
+.glide-sheet:has(.glide-image) .glide-widget-value {font-size:65px}
+.glide-progress {height:22px;margin-top:32px;border-radius:11px;background:linear-gradient(to right,var(--glide-accent) 72%,#ececf2 72%)}
+.glide-list {font-size:52px;line-height:1.9}
+.glide-main {width:2640px;height:2170px;background:linear-gradient(#fdfdfe,#f9f9fb);box-shadow:-3px 0 #1c1c280f,-40px 0 90px -20px #6e6e8c38}
+.glide-title {font-size:145px;font-weight:750;letter-spacing:-.04em}
+.glide-tabs {font-size:62px;padding:20px 35px;background:#eeeef2;border-radius:18px}
+.glide-tab {font-size:58px;color:#93939b;font-weight:510}
+.glide-tag {font-size:46px;padding:15px 30px;border-radius:14px;background:#fbe7f6;color:#ae428e}
+.glide-shade {background:#050409}
+.glide-edge {background:linear-gradient(90deg,rgba(5,4,9,.9),transparent 42%)}

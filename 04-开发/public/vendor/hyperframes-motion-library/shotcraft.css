@@ -1,0 +1,96 @@
+/*
+ * Video Shotcraft (Apache-2.0) recipe adaptation.
+ * No upstream brand video assets used.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #05070c;
+  color: #f8fafc;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#shotcraft-stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #05070c;
+}
+
+#shotcraft-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#shotcraft-error {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(5, 7, 12, 0.92);
+  z-index: 10;
+}
+
+#shotcraft-error[hidden] {
+  display: none;
+}
+
+.shotcraft-error-card {
+  max-width: 640px;
+  width: 100%;
+  padding: 24px 28px;
+  border-radius: 14px;
+  background: #111827;
+  border: 1px solid rgba(248, 113, 113, 0.45);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+}
+
+.shotcraft-error-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.18);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+.shotcraft-error-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.shotcraft-error-message {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #cbd5e1;
+  word-break: break-word;
+}

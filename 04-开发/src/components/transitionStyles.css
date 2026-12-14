@@ -1,0 +1,8 @@
+.transition-demo { position: relative; isolation: isolate; overflow: hidden; container-type: inline-size; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 8px; background: #12171d; }
+.transition-demo-shot, .transition-light, .timeline-clip-layer { position: absolute; inset: 0; }
+.transition-demo-first { background: radial-gradient(circle at 35% 49%, #ffd49e 0 18%, transparent 18.5%), linear-gradient(140deg, #433129, #91552e); }
+.transition-demo-second { background: repeating-linear-gradient(-28deg, #152a4a 0 12px, #194675 13px 16px, #152a4a 17px 28px); }
+.transition-demo-second::before { content: ''; position: absolute; inset: 26% 20%; border: 1px solid #aadeff; border-radius: 6px; background: #62aff55c; box-shadow: 0 0 24px #67caff52; }
+.transition-light { pointer-events: none; background: linear-gradient(104deg, #c7462e0a, #f77534ac 38%, #ffe6a4fb 65%, #fff2d173); mix-blend-mode: screen; }
+.timeline-clip-layer { pointer-events: none; }
+

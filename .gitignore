@@ -1,0 +1,10 @@
+/06-项目素材/
+*.workbench*.json
+*.mp4
+*.mp3
+*.wav
+*.webm
+*.zip
+*.task
+# Binaries supplied by the local dependency install
+/04-开发/public/vendor/portrait-retouch/wasm/

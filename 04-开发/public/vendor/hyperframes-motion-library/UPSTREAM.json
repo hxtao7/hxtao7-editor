@@ -1,0 +1,106 @@
+{
+  "repo": "nutllwhy/hyperframes-motion-library",
+  "url": "https://github.com/nutllwhy/hyperframes-motion-library",
+  "commit": "98c40ca18f23d7dc021a5d84308ab10599482cff",
+  "license": "MIT",
+  "templates": [
+    {
+      "id": "chapter-title",
+      "name": "章节标题",
+      "category": "知识讲解",
+      "duration": 4.5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "big-number-card",
+      "name": "大数字结论卡",
+      "category": "数据可视化",
+      "duration": 5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "number-counter",
+      "name": "数字计数器",
+      "category": "数据可视化",
+      "duration": 5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "before-after-stat",
+      "name": "前后对比数字",
+      "category": "数据可视化",
+      "duration": 5.5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "three-step-flow",
+      "name": "三步流程",
+      "category": "知识讲解",
+      "duration": 6,
+      "size": "1920×1080"
+    },
+    {
+      "id": "keyword-blast",
+      "name": "关键词爆破",
+      "category": "知识讲解",
+      "duration": 5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "bar-chart-grow",
+      "name": "柱状图增长",
+      "category": "数据可视化",
+      "duration": 6,
+      "size": "1920×1080"
+    },
+    {
+      "id": "line-chart-draw",
+      "name": "折线绘制",
+      "category": "数据可视化",
+      "duration": 7,
+      "size": "1920×1080"
+    },
+    {
+      "id": "horizontal-bar-compare",
+      "name": "横向条形对比",
+      "category": "数据可视化",
+      "duration": 5.5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "donut-progress",
+      "name": "圆环占比",
+      "category": "数据可视化",
+      "duration": 5.5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "myth-fact-swap",
+      "name": "误区纠正",
+      "category": "知识讲解",
+      "duration": 5.5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "key-point-marker",
+      "name": "重点标注",
+      "category": "知识讲解",
+      "duration": 4.5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "checklist-pop",
+      "name": "清单核对",
+      "category": "知识讲解",
+      "duration": 5,
+      "size": "1920×1080"
+    },
+    {
+      "id": "timeline-scan",
+      "name": "时间线推进",
+      "category": "知识讲解",
+      "duration": 5.5,
+      "size": "1920×1080"
+    }
+  ]
+}

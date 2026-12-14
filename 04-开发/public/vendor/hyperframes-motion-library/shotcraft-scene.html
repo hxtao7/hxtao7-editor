@@ -1,0 +1,32 @@
+<!doctype html>
+<!--
+  Video Shotcraft (Apache-2.0) recipe adaptation.
+  No upstream brand video assets used.
+-->
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Shotcraft Scene</title>
+    <link rel="stylesheet" href="./shotcraft.css" />
+    <script defer src="./shotcraft-primitives.js"></script>
+    <script defer src="./shotcraft-opening.js"></script>
+    <script defer src="./shotcraft-type-light.js"></script>
+    <link rel="stylesheet" href="./steep-glide.css" />
+    <script defer src="./steep-glide.js"></script>
+    <script defer src="./shotcraft-camera.js"></script>
+    <script defer src="./shotcraft-runtime.js"></script>
+  </head>
+  <body>
+    <main id="shotcraft-stage">
+      <canvas id="shotcraft-canvas" width="1920" height="1080"></canvas>
+      <div id="shotcraft-error" role="alert" hidden>
+        <div class="shotcraft-error-card">
+          <div class="shotcraft-error-badge">Shotcraft Scene Error</div>
+          <h1 id="shotcraft-error-title" class="shotcraft-error-title"></h1>
+          <p id="shotcraft-error-message" class="shotcraft-error-message"></p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
